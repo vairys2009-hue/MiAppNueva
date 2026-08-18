@@ -1,0 +1,14 @@
+.page {
+    padding: 20;
+}
+
+.title {
+    font-size: 24;
+    font-weight: bold;
+    margin-bottom: 12;
+}
+
+.description {
+    font-size: 18;
+    margin-bottom: 20;
+}

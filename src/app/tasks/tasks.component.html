@@ -1,0 +1,23 @@
+<ActionBar title="Mis Tareas"></ActionBar>
+
+<StackLayout class="tasks-container">
+  <Label
+    text="Lista de tareas"
+    class="title"
+  ></Label>
+
+  <StackLayout
+    *ngFor="let task of tasks"
+    class="task-item"
+  >
+    <Label
+      [text]="task.title"
+      class="task-title"
+    ></Label>
+
+    <Label
+      [text]="task.completed ? 'Completada' : 'Pendiente'"
+      class="task-status"
+    ></Label>
+  </StackLayout>
+</StackLayout>
